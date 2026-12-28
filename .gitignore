@@ -1,0 +1,45 @@
+# Build outputs
+build/
+cmake-build-*/
+out/
+
+# Binaries
+*.o
+*.obj
+*.exe
+webdav-server
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+
+# Archives
+*.a
+*.so
+*.dylib
+*.dll
+
+# Packaging
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+
+# macOS
+.DS_Store
+
+# ── Vendor 例外：third_party/liburing 是完整 vendor 的第三方源码 ──
+# 其 Makefile 是源码的一部分，不能被上面的 `Makefile` 规则忽略
+!third_party/**/Makefile
